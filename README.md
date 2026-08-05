@@ -1,5 +1,5 @@
-# AutomationExercisePlaywrightTypeScript
-Sample code for Playwright Typescript exercises
+# Automation-Exercises
+
 This repository contains a Playwright-based automation framework for verifying the Automation Exercise website.
 
 ## Prerequisites
