@@ -1,0 +1,2 @@
+# AutomationExercisePlaywrightTypeScript
+Sample code for Playwright Typescript exercises
